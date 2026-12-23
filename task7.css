@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a{
+            height: 400px;
+            width: 400px;
+            background-image: linear-gradient(45deg,yellow, red ,rgb(156, 49, 156), rgb(249, 15, 152));
+            border-radius: 30px;
+            display: inline-block;
+        }
+        #b{
+            margin: 65px;
+            height: 250px;
+            width: 250px;
+            border: 10px white solid;
+            border-radius: 30px;
+        }
+        #c{
+            height: 110px;
+            width: 110px;
+            margin: 60px;
+            border: 10px white solid;
+            border-radius: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="a">
+        <div id="b">
+            <div id="c"></div>
+            <div id="d"></div>
+        </div>
+    </div>
+</body>
+</html>
