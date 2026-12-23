@@ -1,0 +1,7 @@
+div{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background-image: conic-gradient(red 0deg 45deg,green 45deg 90deg,blue 90deg 135deg,rgb(255, 230, 0) 135deg 180deg,yellow 180deg 225deg,black 225deg 270deg,pink 270deg 315deg,cyan 315deg 360deg);
+}
