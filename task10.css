@@ -75,16 +75,11 @@ body {
     top: 50%;
     left: 50%;
 
-    transform: translate(-50%, -50%);
-
-    width: 90%;
     text-align: center;
 }
 
 .hero-content h1 {
     font-size: 65px;
-    font-weight: 900;
-    line-height: 1.4;
     margin-bottom: 20px;
 }
 .hero-content h2 {
