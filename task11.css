@@ -1,0 +1,146 @@
+#a1{
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    border-radius: 200%;
+    background-color: rgb(247, 210, 26 );
+}
+
+#a2{
+    height: 123px;
+    width: 306px;
+    
+    display: inline-block;
+    position: relative;
+}
+
+#a21{
+    height: 11px;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: inline-block;
+    top: 57px;
+    left: 59px;
+    position: relative;
+    background-color: rgb(94, 41, 41);
+    animation: eyebrow infinite 1s;
+
+    
+}
+
+#a22{
+    height: 11px;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: inline-block;
+    top: 57px;
+    left: 131px;
+    position: relative;
+     background-color: rgb(94, 41, 41);
+      animation: eyebrow infinite 1s;
+
+    
+}
+#a31{
+    height: 70px;
+    width: 60px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: inline-block;
+    top: -16px;
+    left: 59px;
+    position: relative;
+    background-color: white;
+
+    
+}
+
+#a32{
+    height: 70px;
+    width: 60px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: inline-block;
+    top: -16px;
+    left: 120px;
+    position: relative;
+     background-color: white;
+
+    
+}
+#a311{
+    position: relative;
+    top: 22px;
+    left: 17px;
+    height: 19px;
+    width: 19px;
+    border:1px solid;
+    border-radius: 50%;
+        
+    background-color: black;
+      animation: eyes infinite 1s;
+}
+
+#a312{
+    position: relative;
+    top: 22px;
+    left: 17px;
+    height: 19px;
+    width: 19px;
+    border:1px solid;
+    border-radius: 50%; 
+    background-color: black;
+    animation: eyes infinite 1s;
+
+}
+
+#a4{
+    height: 70px;
+    width: 60px;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: inline-block;
+    top: -16px;
+    left: 120px;
+    position: relative;
+     background-color: rgb(94, 41, 41);
+     transform-origin: bottom;
+        animation: mouth infinite 1s;
+    
+}
+@keyframes eyebrow{
+    50%{
+        top:37px;
+    }
+    100%{
+        top:57px;
+    }
+
+
+    
+  }
+ 
+  @keyframes eyes {
+        25%{
+    left: 20px;
+        }
+        50%{
+            left: 10px;
+        }
+        
+    }
+   @keyframes mouth {
+    0% {
+        transform: scaleY(0.3);
+    }
+
+    50% {
+        transform: scaleY(1);
+    }
+
+    100% {
+        transform: scaleY(0.3);
+    }
+}
