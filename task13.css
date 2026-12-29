@@ -1,0 +1,36 @@
+
+
+
+
+nav{
+    height: 75px;
+    width: 95%;
+   border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    align-self: center;
+  margin-left: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: rgb(197, 232, 110);
+  box-shadow: 5px 5px 5px;
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    width: 200px;
+    align-self: center;
+    list-style: none;
+}
+button{
+    
+    height: 50px;
+    width: 200px;
+    background-color: rgba(99, 187, 41, 0.492);
+    color: rgb(10, 0, 18);
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    align-self: center;
+
+}

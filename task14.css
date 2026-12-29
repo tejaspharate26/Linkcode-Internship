@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Chango&display=swap');
+
+{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #7bc6cc, #9be6b4, #c6f3dc) fixed;
+}
+
+h1 {
+  font-family: 'Chango', sans-serif;
+  font-weight: 400;
+  font-size: 46px;
+  color: #143627;
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.card-container {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  width: 330px;
+  margin: 13px;
+  padding: 34px 30px;
+  border-radius: 6px;
+  background-color: #effaf3;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+  font-family: 'Chango', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  color: #194d33;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #214534;
+}
+
+.shadow:hover {
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.32);
+}
+
+.move-up:hover {
+  transform: translateY(-10px);
+}
+
+.rotate:hover {
+  transform: rotate(-3deg);
+}
+
+.shrink:hover {
+  transform: scale(0.94);
+}
+
+.grow:hover {
+  transform: scale(1.05);
+}
+
+.pulse:hover {
+  animation: pulse 0.8s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
